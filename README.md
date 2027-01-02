@@ -10,6 +10,8 @@ Dual CLI + GUI Per-App WASAPI/PulseAudio Mixer.
 
 [![licence](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![rust](https://img.shields.io/badge/rust-2021-orange)](Cargo.toml) [![platform](https://img.shields.io/badge/platform-windows%2010%20%2F%2011%20%C2%B7%20linux-lightgrey)](#build) [![mode](https://img.shields.io/badge/mode-CLI%20%2B%20GUI-informational)](#what-it-does)
 
+**Page:** https://drsamonline.github.io/audix/
+
 ## What it does
 
 - **GUI Mode (`audix` or `audix --gui`):** Native `eframe`/`egui` mini-mixer window with smooth horizontal volume sliders (`0..100%`), per-app mute toggle buttons, and live session refresh.
