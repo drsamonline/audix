@@ -4,7 +4,7 @@
 **Language:** Rust 2021  
 **Mode:** **System App — Dual CLI + Native GUI**  
 **Targets:** Windows 10/11 & Linux  
-**Provenance:** Upgraded from [`IDEAS/AUDIX.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/AUDIX.md).  
+**Provenance:** Upgraded from `IDEAS/AUDIX.md`.  
 **Budgets:** Binary `< 5 MB` | Peak RAM: CLI `< 3 MB`, GUI `< 20 MB`
 
 ---

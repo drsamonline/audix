@@ -15,7 +15,7 @@ Audit run on 2027-01-02 against the repository at that date.
 
 ## Fixes
 
-- Drop the local `file:///G:/...` provenance links in the docs (1 of them). They point at a folder that only exists on the build machine.
+- Done on 2027-01-02: the 1 local `file:///G:/...` provenance links were removed from the docs.
 - No CHANGELOG.md yet.
 
 ## Improvements
