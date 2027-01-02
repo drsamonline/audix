@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="audix: Dual CLI + GUI Per-App WASAPI/PulseAudio Mixer" width="100%">
+  <img src="assets/readme/card.svg" alt="audix: Per-app audio mixer: CLI and native GUI for Windows and Linux" width="100%">
 </p>
 <!-- visual:end -->
 
